@@ -1,0 +1,21 @@
+Root Cause,Symptom_Condition,Symptom_Component,Fix_Condition,Fix_Component
+Not Tighten,Loose,Unknown,Unknown,Bolts
+Not Installed,Open,Fuel Door,Installed,Gas Strut
+Unknown,Crushed,Compressor Pressure Line,Unknown,Braided Steel
+Unknown,Oil Running,Unknown,Unknown,O-Ring
+Not Installed,Missing,Vector,Installed,Unknown
+Leaking,Oil Dripping,Coupler,Unknown,Coupler
+Not Included,Missing,Boom,Unknown,Brackets
+Out of Fitting,Oil Dripping,Unknown,Unknown,O-Ring
+Blown,Oil Leak,Unknown,Unknown,Oring
+Poor Material,Broke,Harness,Installed,NCV Harness
+Leaking,Leak,Rinse Tank,Cleaned Out,Tube
+Failed Sending,Open,Fuel Sender,Unknown,Unknown
+No Oring,Leak,Unknown,Installed,Oring
+Not Tighten,Leak,Unknown,Replaced,Oring
+Out of Range,Fold Uneven,Boom,Unknown,Sensor
+Unknown,Unknown,Unknown,Unknown,O-Ring
+Fault,Unknown,Boom,Unknown,Sensor
+Internal Issue,Error Codes,Unknown,Unknown,Counter
+Screwed in a Thread,Leak,Unknown,Unknown,Threads
+Fault,Loose,Condenser,Unknown,Threads
